@@ -1,5 +1,7 @@
 # DSA: Blind 75 in Java 🧠
 
+<p align="center"><img src="docs/banner.svg" width="100%" alt="DSA: Blind 75 banner"/></p>
+
 > Java solutions to problems from Striver's **Blind 75** sheet, grouped by data-structure family.
 
 ![Java](https://img.shields.io/badge/Java-orange?logo=openjdk)
